@@ -15,6 +15,7 @@ resource "aws_subnet" "Public_subnet" {
 resource "aws_subnet" "Private_subnet" {
   vpc_id     = aws_vpc.task_vpc.id
   cidr_block = var.private_subnet_cidr
+  availability_zone = "ap-south-2a"
 }
 
 resource "aws_subnet" "Private_subnet_2" {
